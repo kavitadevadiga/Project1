@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101329">
+  <title>Kavita | Internship Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap nav">
+      <div class="brand">Kavita<span>.</span></div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Internship work</a><a href="#demo">Live demos</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <header class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Internship completed · Front-End Development</div>
+          <h1>Building ideas<br>into <span class="gradient">interactive</span><br>experiences.</h1>
+          <p>Hi, I'm Kavita — a BCA student interested in software development. This page showcases the work I completed during my Front-End Development Internship at Cognifyz Technologies.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore my work ↘</a>
+            <a class="btn secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <aside class="showcase">
+          <div class="mini-top"><span>INTERNSHIP SHOWCASE</span><span class="lights"><i></i><i></i><i></i></span></div>
+          <div class="feature-icon">✦</div>
+          <h3>Front-End Development</h3>
+          <p>A responsive, interactive website demonstrating core front-end concepts and practical JavaScript features.</p>
+          <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">REST API</span></div>
+        </aside>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">A little about me</div><h2>Learning by building.</h2><p>I enjoy turning what I learn into working projects and improving my skills one step at a time.</p></div>
+        <div class="about-grid">
+          <div class="panel"><div class="status">Internship completed</div><h3>Cognifyz Technologies</h3><p>Front-End Development Internship</p><p class="note">A practical learning experience focused on website structure, styling, responsive layouts and interactivity.</p></div>
+          <div class="panel"><h3>My current focus</h3><p>Building a strong foundation in web technologies and software development as a Bachelor of Computer Applications student.</p><div class="skills"><span class="skill">BCA Student</span><span class="skill">Software Development</span><span class="skill">Front-End</span><span class="skill">Continuous Learning</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Tools & technologies</div><h2>What I used.</h2><p>Technologies applied while creating this internship website.</p></div>
+        <div class="grid3">
+          <article class="card"><div class="num">01 / STRUCTURE</div><h3>HTML5</h3><p>Organized the page using semantic sections, headings, navigation and a contact form.</p></article>
+          <article class="card"><div class="num">02 / PRESENTATION</div><h3>CSS3</h3><p>Designed the layout, visual styling, cards and responsive behavior for different screens.</p></article>
+          <article class="card"><div class="num">03 / INTERACTION</div><h3>JavaScript</h3><p>Added interactive controls, API data fetching and client-side form validation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Internship work</div><h2>Features I implemented.</h2><p>The website brings together the main tasks into one project showcase.</p></div>
+        <div class="grid3">
+          <article class="card"><div class="num">TASK 01</div><h3>Page structure</h3><p>Created headings, content sections, navigation and an introductory profile area.</p></article>
+          <article class="card"><div class="num">TASK 02–03</div><h3>Styling & responsive layout</h3><p>Used CSS styling and flexible layouts to make the page adapt to smaller screens.</p></article>
+          <article class="card"><div class="num">TASK 04</div><h3>Interactive behavior</h3><p>Added a button that changes the page background and updates its message.</p></article>
+          <article class="card"><div class="num">TASK 05</div><h3>REST API integration</h3><p>Fetched sample post data from a public API and displayed the returned content.</p></article>
+          <article class="card"><div class="num">TASK 06</div><h3>Form validation</h3><p>Validated name, email and message fields and displayed feedback to the user.</p></article>
+          <article class="card"><div class="num">OUTCOME</div><h3>One complete showcase</h3><p>Combined the internship concepts into a single interactive website.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Try it out</div><h2>Small live demonstrations.</h2><p>Interact with a couple of features right here on the page.</p></div>
+        <div class="demo">
+          <div class="demo-box"><h3>🎨 Background switcher</h3><p>Tap the button to cycle through page colors.</p><button class="btn primary" id="colorButton" type="button">Change background</button><div class="result" id="colorResult">Ready when you are.</div></div>
+          <div class="demo-box"><h3>🌐 Public API sample</h3><p>Load a sample post from JSONPlaceholder.</p><button class="btn secondary" id="apiButton" type="button">Fetch sample data</button><div class="result" id="apiResult">API response will appear here.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Say hello</div><h2>Let's connect.</h2><p>Have a question or want to talk about my project? Send a message below.</p></div>
+        <div class="panel">
+          <form id="contactForm" novalidate>
+            <div class="about-grid">
+              <div><label for="name">Name</label><input id="name" type="text" placeholder="Your name"><small id="nameError"></small></div>
+              <div><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"><small id="emailError"></small></div>
+            </div>
+            <label for="message">Message</label><textarea id="message" rows="4" placeholder="Write your message..."></textarea><small id="messageError"></small>
+            <div class="actions"><button class="btn primary" type="submit">Validate message ↗</button></div>
+            <p class="note">Demo form: it validates your input in the browser and does not send or store messages.</p>
+            <div id="success" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">Designed & built by <strong>Kavita</strong> · Front-End Development Internship Showcase</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
